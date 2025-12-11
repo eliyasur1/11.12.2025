@@ -1,0 +1,28 @@
+nav {
+    background-color: aqua;
+}
+
+ul {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+}
+
+ul li a {
+    text-decoration: none;
+    
+    
+}
+
+footer {
+    background-color: bisque;
+   
+}
+
+.f {
+  text-align: center;
+}
+
+.b p{
+    text-align: center;
+}
